@@ -1,0 +1,185 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&display=swap');
+body{
+  height: 100vh;
+  margin: 0;
+  padding: 0;
+}
+
+* {
+  box-sizing: border-box;
+  transition: 0.2s;
+  font-family: 'Space Grotesk';
+  margin: 0;
+}
+
+main{
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  height: 100vh;
+  width: 100%;
+}
+
+.back {
+  width: 447px;
+  height: 245px;
+  align-self: end;
+  position: relative;
+}
+
+
+.ba{
+  position: absolute;
+  left: 0;
+  top: 0;
+  z-index: -1;
+  height: 100%;
+  width: 100%;
+}
+
+.back p{
+  position: absolute;
+  right: 13%;
+  top: 45%;
+  color: white;
+  letter-spacing: 2px;
+}
+
+.front {
+  width: 447px;
+  height: 245px;
+  position: relative;
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.fr{
+  position: absolute;
+  left: 0;
+  top: 0;
+  z-index: -1;
+}
+
+.front .info{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+  color: white;
+}
+
+.front .info h1{
+  align-self: start;
+}
+
+.front .info .bottom{
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.logo{
+  height: 47px;
+  width: 84px;
+}
+
+.cards{
+  width: 541px;
+  height: 527px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.bg-image{
+  height: 100%;
+  position: absolute;
+  left: 0;
+  top: 0;
+  z-index: -2;
+}
+.inputs{
+  width: 381px;
+  height: 352px;
+  display: flex;
+  flex-direction: column;
+  gap: 5%;
+}
+.inputs input{
+  width: 381px;
+  height: 45px;
+  border-radius: 8px;
+  border: 1px solid #DFDEE0;
+  padding-left: 1em;
+  color: #21092F;
+}
+.inputs input::placeholder{
+  opacity: 40%;
+  font-size: 16px;
+}
+.inputs p{
+  font-weight: 500;
+  font-size: 12px;
+  line-height: 100%;
+  letter-spacing: 2px;
+  display: flex;
+  margin-bottom: 2%;
+}
+.inputs .bottom2{
+  display: flex;
+  justify-content: space-between;
+}
+.inputs .cvc input{
+  width: 191px;
+  height: 45px;
+}
+.inputs .date input{
+  width: 80px;
+  height: 45px;
+}
+.inputs .date .r{
+  margin-left: 8px;
+}
+button{
+  width: 381px;
+  height: 53px;
+  border-radius: 8px;
+  color: white;
+  background-color: #21092F;
+  cursor: pointer;
+}
+button:hover{
+  background-color: #330d49;
+}
+button:active{
+  background-color: #561879;
+}
+.ty-page{
+  width: 381px;
+  height: 291px;
+  text-align: center;
+}
+.tp-page img{
+  width: 80px;
+  height: 80px;
+}
+.bottom3 h1{
+  font-weight: 500;
+  font-size: 24px;
+  line-height: 100%;
+  letter-spacing: 3.42px;
+  margin-top: 7%;
+}
+.bottom3 p{
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 100%;
+  letter-spacing: 0px;
+  color: #8F8694;
+  margin-top: 5%;
+}
+.bottom3 button{
+  margin-top: 10%;
+  
+}
